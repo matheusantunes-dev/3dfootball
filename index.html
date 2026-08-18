@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Football 3D - Ultra Mega Avançado</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="placar">
+        <span class="time-casa" id="golsCasa">0</span>
+        <span class="vs">⚽</span>
+        <span class="time-visitante" id="golsVisitante">0</span>
+    </div>
+    <div id="tempo">90:00</div>
+    <div id="instrucoes">
+        <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Mover · <kbd>Espaço</kbd> Chutar
+    </div>
+    <div id="mensagem"></div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.152.0/build/three.module.js"
+            }
+        }
+    </script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

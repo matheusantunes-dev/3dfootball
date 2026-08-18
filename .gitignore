@@ -1,0 +1,11 @@
+# Diretórios de sistema
+.DS_Store
+Thumbs.db
+
+# Pastas de editor
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.log
+*.tmp
